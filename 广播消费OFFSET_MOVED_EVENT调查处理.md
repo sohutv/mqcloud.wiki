@@ -1,5 +1,5 @@
 ## 一、现象
-mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误，详细预警如下：
+mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误的预警邮件，详细预警如下：
 
 ![](images/1_offset_warn.png)
 
