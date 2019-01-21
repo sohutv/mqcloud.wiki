@@ -51,9 +51,13 @@ mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误
 
 此日志表明消费者的订阅关系发生了改变，其上报心跳到broker，broker检测到关系变化，打印该日志。
 
-中间省略符号第四条日志含义：
+中间省略符号：
 
-省略了重复的日志，在20秒过后，又重复打印类似第三条日志内容，该日志对应broker的`org.apache.rocketmq.broker.client.ConsumerGroupInfo` 的如下代码：
+省略了重复的日志。
+
+第四条日志含义：
+
+在20秒过后，又重复打印类似第三条日志内容，该日志对应broker的`org.apache.rocketmq.broker.client.ConsumerGroupInfo` 的如下代码：
 
 ![](images/1_update_subscription.png)
 
@@ -70,7 +74,7 @@ mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误
 
 带着上面两个问题，来捋一下消费者的代码。
 
-首先先看第2个问题：`2. broker告诉消费者正确的offset后，消费者为什么没有采用，还是发送之前错误的offset？` ，针对consumer请求偏移量过小的情况，broker会响应ResponseCode.PULL_OFFSET_MOVED的状态码，消费者会转换为PullStatus.OFFSET_ILLEGAL，`DefaultMQPushConsumer`对应的行为是更新`OffsetStore`为broker返回的正确值，接着标记该`ProcessQueue`下线，再从处理队列中移除掉，即不再消费这个队列，对应代码如下：
+首先看第2个问题：`2. broker告诉消费者正确的offset后，消费者为什么没有采用，还是发送之前错误的offset？` ，针对consumer请求偏移量过小的情况，broker会响应ResponseCode.PULL_OFFSET_MOVED的状态码，消费者会转换为PullStatus.OFFSET_ILLEGAL，`DefaultMQPushConsumer`对应的行为是更新`OffsetStore`为broker返回的正确值，接着标记该`ProcessQueue`下线，再从处理队列中移除掉，即不再消费这个队列，对应代码如下：
 
 ![](images/1_offset_illegal.png)
 
@@ -88,7 +92,7 @@ mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误
 
 了解这块代码就可以知道，无论是路由关系：topic<->broker<->队列关系发生变化，还是consumer的消费关系：比如移除`ProcessQueue` 发生变化，都会进行再平衡：即对所有队列进行重新分配消费，包括有问题的队列。
 
-那么问题又来了，**为什么重新消费有问题的队列offset取的还是之前的呢？**
+那么还是之前的问题，**为什么重新消费有问题的队列offset取的还是旧的呢？**
 
 难道是重新分配消费时没有取到正确的offset吗？看下rebalance对应的代码：`org.apache.rocketmq.client.impl.consumer.RebalanceImpl.updateProcessQueueTableInRebalance`
 
@@ -100,7 +104,7 @@ mqcloud持续发送topic为digg-topic的消费者digg-group发生偏移量错误
 long lastOffset = offsetStore.readOffset(mq, ReadOffsetType.READ_FROM_STORE);
 ```
 
-readOffet简化代码如下：
+offsetStore.readOffset简化代码如下：
 
 ```
 public long readOffset(final MessageQueue mq, final ReadOffsetType type) {
@@ -124,7 +128,7 @@ public long readOffset(final MessageQueue mq, final ReadOffsetType type) {
 }
 ```
 
-readLocalOffset代码如下：
+this.readLocalOffset代码如下：
 
 ```
 private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
@@ -153,7 +157,7 @@ private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
 
 即直接从`~/.rocketmq_offsets`下读取对应的文件，返回相应的偏移量。
 
-我们已经知道如果broker如果响应`ResponseCode.PULL_OFFSET_MOVED`，消费者会更新`OffsetStore`为broker返回正确值。而`OffsetStore`是会定时持久化的，也就是说**可能持久化有问题，导致偏移量无法更新**。
+我们已经知道如果broker如果响应`ResponseCode.PULL_OFFSET_MOVED`，消费者会更新`OffsetStore`为broker返回正确值。而`OffsetStore`是会定时将内存的offset持久化到硬盘上的，也就是说**可能持久化有问题，导致偏移量无法更新**。
 
 ## 五、消费者表现
 
@@ -169,6 +173,5 @@ private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
 
 ## 六、总结
 
-broadcasting模式消费者，偏移量存储在本地，如果本地磁盘有问题，导致不可写，会导致消费停滞。
-
-另外，针对docker，建议设置`rocketmq.client.localOffsetStoreDir==/持久化路径`即，将offset写到可以持久化的存储里，否则重启消费者会导致消费时跳过部分消息。
+1. broadcasting模式消费者，偏移量存储在本地，如果本地磁盘有问题，导致不可写，会导致消费停滞。
+2. 另外，针对docker，建议设置`rocketmq.client.localOffsetStoreDir==/持久化路径`即，将offset写到可以持久化的存储里，否则重启消费者会导致消费时跳过部分消息。
