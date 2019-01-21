@@ -157,7 +157,7 @@ private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
 
 即直接从`~/.rocketmq_offsets`下读取对应的文件，返回相应的偏移量。
 
-我们已经知道如果broker如果响应`ResponseCode.PULL_OFFSET_MOVED`，消费者会更新`OffsetStore`为broker返回正确值。而`OffsetStore`是会定时将内存的offset持久化到硬盘上的，也就是说**可能持久化有问题，导致偏移量无法更新**。
+我们已经知道broker如果响应`ResponseCode.PULL_OFFSET_MOVED`，消费者会更新`OffsetStore`为broker返回正确值。而`OffsetStore`是会定时将内存的offset持久化到硬盘上的，也就是说**可能持久化有问题，导致偏移量无法更新**。
 
 ## 五、消费者表现
 
@@ -173,5 +173,5 @@ private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
 
 ## 六、总结
 
-1. broadcasting模式消费者，偏移量存储在本地，如果本地磁盘有问题，导致不可写，会导致消费停滞。
+1. broadcasting模式消费者，偏移量存储在本地，如果本地磁盘有问题，导致不可写，此时重启的话，offset会从本地磁盘读取，可能会导致消费停滞。
 2. 另外，针对docker，建议设置`rocketmq.client.localOffsetStoreDir==/持久化路径`即，将offset写到可以持久化的存储里，否则重启消费者会导致消费时跳过部分消息。
