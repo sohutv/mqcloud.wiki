@@ -4,7 +4,7 @@
 4. [客户端的使用](https://github.com/sohutv/sohu-tv-mq/wiki/4.%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%9A%84%E4%BD%BF%E7%94%A8)
 5. [邮件预警&登录实现](https://github.com/sohutv/sohu-tv-mq/wiki/5.%E9%82%AE%E4%BB%B6%E9%A2%84%E8%AD%A6&%E7%99%BB%E5%BD%95%E5%AE%9E%E7%8E%B0)
 6. [其他说明](https://github.com/sohutv/sohu-tv-mq/wiki/6.%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)
-7. 运维注意事项
+7. MQCloud使用
     1. [broker迁移](https://github.com/sohutv/sohu-tv-mq/wiki/broker%E8%BF%81%E7%A7%BB)
 8. 问题记录
     1. [广播消费OFFSET_MOVED_EVENT问题调查](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%B9%BF%E6%92%AD%E6%B6%88%E8%B4%B9OFFSET_MOVED_EVENT%E9%97%AE%E9%A2%98%E8%B0%83%E6%9F%A5)
