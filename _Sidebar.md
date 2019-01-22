@@ -7,4 +7,4 @@
 7. 运维注意事项
     1. [broker迁移](https://github.com/sohutv/sohu-tv-mq/wiki/broker%E8%BF%81%E7%A7%BB)
 8. 问题记录
-    1. [广播消费OFFSET_MOVED_EVENT调查处理](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%B9%BF%E6%92%AD%E6%B6%88%E8%B4%B9OFFSET_MOVED_EVENT%E8%B0%83%E6%9F%A5%E5%A4%84%E7%90%86)
+    1. [广播消费OFFSET_MOVED_EVENT问题调查](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%B9%BF%E6%92%AD%E6%B6%88%E8%B4%B9OFFSET_MOVED_EVENT%E9%97%AE%E9%A2%98%E8%B0%83%E6%9F%A5)
