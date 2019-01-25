@@ -161,7 +161,7 @@ private OffsetSerializeWrapper readLocalOffset() throws MQClientException {
 
 ## 五、消费者表现
 
-**联系业务同学，发现是docker容器变成不可写的了，导致offset无法写入**。由于消费者没有增加rocketmq相关的日志配置，所以没有更详细的日志输出，建议消费者一定加上[日志配置](https://github.com/sohutv/sohu-tv-mq/tree/master/mq-cloud/src/main/resources/static/file)。
+**联系业务同学，发现rocketmq offset文件所在磁盘故障，导致offset无法写入**。由于消费者没有增加rocketmq相关的日志配置，所以没有更详细的日志输出，建议消费者一定加上[日志配置](https://github.com/sohutv/sohu-tv-mq/tree/master/mq-cloud/src/main/resources/static/file)。
 
 到这里，还有一个遗留问题，就是`1. 为什么消费者的subVersion每隔20秒，就发生一次更新？`查看`org.apache.rocketmq.client.impl.consumer.RebalanceService` 果然发现其执行频率为20秒一次：
 
