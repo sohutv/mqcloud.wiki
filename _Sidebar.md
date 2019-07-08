@@ -8,6 +8,4 @@
     1. [broker迁移](https://github.com/sohutv/sohu-tv-mq/wiki/broker%E8%BF%81%E7%A7%BB)
     2. [有关Trace消息](https://github.com/sohutv/sohu-tv-mq/wiki/7.%E6%9C%89%E5%85%B3Trace%E6%B6%88%E6%81%AF)
     3. [有关事务消息](https://github.com/sohutv/sohu-tv-mq/wiki/8.%E6%9C%89%E5%85%B3%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF)
-    3. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/9.%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
-8. 问题记录
-    1. [广播消费OFFSET_MOVED_EVENT问题调查](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%B9%BF%E6%92%AD%E6%B6%88%E8%B4%B9OFFSET_MOVED_EVENT%E9%97%AE%E9%A2%98%E8%B0%83%E6%9F%A5)
+    4. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/9.%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
