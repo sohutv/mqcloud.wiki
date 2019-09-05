@@ -9,7 +9,7 @@
     4. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
 6. MQCloud文档
     * 用户指南
-        1. [生产和消费](http://mq.tv.sohuno.com/wiki/userGuide/produceAndConsume)
+        1. [生产和消费](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/produceAndConsume.md)
         2. [客户端公共配置](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/client.md)
         3. [生产者接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/clientProducer.md)
         4. [消费者接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/clientConsumer.md)
