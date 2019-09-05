@@ -7,3 +7,22 @@
     2. [有关Trace消息](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3Trace%E6%B6%88%E6%81%AF)
     3. [有关事务消息](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF)
     4. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
+6. MQCloud文档
+    * 用户指南
+        1. [生产和消费](http://mq.tv.sohuno.com/wiki/userGuide/produceAndConsume)
+        2. [客户端公共配置](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/client.md)
+        3. [生产者接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/clientProducer.md)
+        4. [消费者接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/clientConsumer.md)
+        5. [topic](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/topic.md)
+        6. [消息查询](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/messageQuery.md)
+        7. [监控预警](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/monitorAndWarn.md)
+        8. [常见问题](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/faq.md)
+    * 开发指南
+        1. [介绍](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/intro.md)
+        2. [NameServer寻址](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/nameServer.md)
+        3. [客户端](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/client.md)
+        4. [统计监控预警](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/statMonitorWarning.md)
+        5. [消息追踪](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/messageTrace.md)
+        6. [api汇总](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/api.md)
+    * 疑难杂症
+        1. [广播消费模式的消费者OFFSET_MOVED_EVENT预警问题调查](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/broadcastingOffsetMovedEvent.md)
