@@ -4,6 +4,6 @@
 4. [其他说明](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)
 5. MQCloud使用
     1. [broker迁移](https://github.com/sohutv/sohu-tv-mq/wiki/broker%E8%BF%81%E7%A7%BB)
-    2. [有关Trace消息](https://github.com/sohutv/sohu-tv-mq/wiki/7.%E6%9C%89%E5%85%B3Trace%E6%B6%88%E6%81%AF)
-    3. [有关事务消息](https://github.com/sohutv/sohu-tv-mq/wiki/8.%E6%9C%89%E5%85%B3%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF)
-    4. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/9.%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
+    2. [有关Trace消息](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3Trace%E6%B6%88%E6%81%AF)
+    3. [有关事务消息](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3%E4%BA%8B%E5%8A%A1%E6%B6%88%E6%81%AF)
+    4. [有关日志](https://github.com/sohutv/sohu-tv-mq/wiki/%E6%9C%89%E5%85%B3%E6%97%A5%E5%BF%97)
