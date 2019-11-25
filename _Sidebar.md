@@ -25,4 +25,7 @@
         5. [消息追踪](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/messageTrace.md)
         6. [api汇总](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/api.md)
     * 疑难杂症
-        1. [广播消费模式的消费者OFFSET_MOVED_EVENT预警问题调查](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/broadcastingOffsetMovedEvent.md)
+        1. [broker僵死时客户端发送消息支持重试](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/sendMessageRetry.md)
+        2. [broker负载过高](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/brokerOverload.md)
+        3. [NameServer更新导致客户端No topic route info in name server for the topic](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/nameServerUpdateBug.md)
+        4. [广播消费模式的消费者OFFSET_MOVED_EVENT预警问题调查](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/broadcastingOffsetMovedEvent.md) 
