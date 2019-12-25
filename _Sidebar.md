@@ -17,6 +17,8 @@
         6. [消息查询](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/messageQuery.md)
         7. [监控预警](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/monitorAndWarn.md)
         8. [常见问题](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/faq.md)
+        9. [go接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/go.md)
+        10. [python接入](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/userGuide/python.md)
     * 开发指南
         1. [介绍](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/intro.md)
         2. [NameServer寻址](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/developerGuide/nameServer.md)
@@ -29,3 +31,5 @@
         2. [broker负载过高](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/brokerOverload.md)
         3. [NameServer更新导致客户端No topic route info in name server for the topic](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/nameServerUpdateBug.md)
         4. [广播消费模式的消费者OFFSET_MOVED_EVENT预警问题调查](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/broadcastingOffsetMovedEvent.md) 
+        5. [slave落后master数据量为负](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/slaveFallBehindMaster.md)
+        6. [subscriptionNotLatest](https://github.com/sohutv/mqcloud/blob/master/mq-cloud/src/main/resources/static/wiki/troubleshooting/subscriptionNotLatest.md)
