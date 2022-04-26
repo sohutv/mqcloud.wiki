@@ -1,6 +1,6 @@
 1. [演示模式](https://github.com/sohutv/mqcloud/wiki/%E6%BC%94%E7%A4%BA%E6%A8%A1%E5%BC%8F)
-2. [本地运行](https://github.com/sohutv/mqcloud/wiki/%E6%9C%AC%E5%9C%B0%E8%BF%90%E8%A1%8C)
-3. [生产运行](https://github.com/sohutv/mqcloud/wiki/%E7%94%9F%E4%BA%A7%E8%BF%90%E8%A1%8C)
+2. [本地模式](https://github.com/sohutv/mqcloud/wiki/%E6%9C%AC%E5%9C%B0%E8%BF%90%E8%A1%8C)
+3. [生产模式](https://github.com/sohutv/mqcloud/wiki/%E7%94%9F%E4%BA%A7%E8%BF%90%E8%A1%8C)
 4. [创建集群](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%88%9B%E5%BB%BA%E9%9B%86%E7%BE%A4)
 5. [客户端的使用](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%9A%84%E4%BD%BF%E7%94%A8)
 6. [其他说明](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)
