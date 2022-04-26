@@ -1,4 +1,5 @@
 1. [快速运行](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%BF%AB%E9%80%9F%E8%BF%90%E8%A1%8C)
+1. [演示模式](https://github.com/sohutv/mqcloud/wiki/%E6%BC%94%E7%A4%BA%E6%A8%A1%E5%BC%8F)
 2. [创建集群](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%88%9B%E5%BB%BA%E9%9B%86%E7%BE%A4)
 3. [客户端的使用](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%AE%A2%E6%88%B7%E7%AB%AF%E7%9A%84%E4%BD%BF%E7%94%A8)
 4. [其他说明](https://github.com/sohutv/sohu-tv-mq/wiki/%E5%85%B6%E4%BB%96%E8%AF%B4%E6%98%8E)
